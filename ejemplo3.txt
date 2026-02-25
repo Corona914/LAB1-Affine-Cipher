@@ -1,0 +1,3 @@
+Desarrollar un programa en Python que correrá en la máquina virtual MV o Docker y que sea capaz levantar
+los distintos métodos de enrutamiento indicados en las ramas de la topología y permitir que exista
+conectividad en toda la red en R5.

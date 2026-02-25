@@ -1,0 +1,4 @@
+User: admin
+Pass: P@ssw0rd_2026!
+Amount: $1,250.00
+Status: OK.

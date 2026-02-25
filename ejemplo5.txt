@@ -1,0 +1,6 @@
+#include <iostream>
+
+int main() {
+    std::cout << "Cryptography Lab 01: Affine Cipher" << std::endl;
+    return 0;
+}

@@ -1,0 +1,1 @@
+Desarrollo de una estación meteorológica automática mediante sensores de bajo costo y un SoC basado en IoT con interfaz web
